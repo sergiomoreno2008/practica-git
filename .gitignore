@@ -1,0 +1,5 @@
+﻿# Fitxers que Git ha d'ignorar
+.env
+*.log
+*.class
+bin/
